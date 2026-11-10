@@ -1,5 +1,5 @@
 {
-  "lastId": 10722,
+  "lastId": 10813,
   "movies": [
     {
       "id": 1,
@@ -202901,24 +202901,6 @@
       ]
     },
     {
-      "id": 10719,
-      "tmdbId": 1263337,
-      "title": "En el corazón de la bestia",
-      "year": "2026",
-      "rating": "7.4",
-      "genres": [
-        "Aventura",
-        "Suspense"
-      ],
-      "overview": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentan intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
-      "poster": "https://image.tmdb.org/t/p/w500/h9Ql2vsltCOuf44c28nInxjzL2m.jpg",
-      "backdrop": "https://image.tmdb.org/t/p/w1280/bicMU6xVD5deVyKP2azpyx7xkmH.jpg",
-      "urls": [
-        "https://streamwish.to/e/ouf5qbur755w",
-        "https://vidhidepro.com/v/crv9vrdfolda"
-      ]
-    },
-    {
       "id": 10720,
       "tmdbId": 1437195,
       "title": "En vivo desde el infierno",
@@ -202970,6 +202952,1712 @@
       "urls": [
         "https://streamwish.to/e/4xzuokmbw7ry",
         "https://vidhidepro.com/v/kmmglffyc9bx"
+      ]
+    },
+    {
+      "id": 10723,
+      "tmdbId": 1743695,
+      "title": "El Club del Pie Izquierdo",
+      "year": "2026",
+      "rating": "6.0",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/v6b6cclN83KM8AM6NLSphumlstO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6dDCdPSp7ULB1zYimKDE9D48795.jpg",
+      "urls": [
+        "https://streamwish.to/e/8xujavgxopb2",
+        "https://vidhidepro.com/v/69s7ijrcnnue",
+        "https://vidara.to/e/0uf1D70DkqSdF"
+      ]
+    },
+    {
+      "id": 10724,
+      "tmdbId": 11141,
+      "title": "Hasta que la ley nos separe",
+      "year": "2004",
+      "rating": "5.8",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "overview": "Daniel Rafferty (Pierce Brosnan) y Audrey Woods (Julianne Moore) son dos importantes abogados de Nueva York especializados en casos de divorcios, que llevan tiempo enfrentándose en los tribunales defendiendo los intereses de sus clientes con métodos completamente distintos. Los dos han sido testigos de múltiples casos en los que el amor se ha convertido en odio.",
+      "poster": "https://image.tmdb.org/t/p/w500/5QjdGWl95OIZ3vT391czQvxvTV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ktvFYpvolLOzUzWV7tXt6Mz0jwH.jpg",
+      "urls": [
+        "https://streamwish.to/e/hvoube1imq1p",
+        "https://vidhidepro.com/v/ehvxzyp9qun4",
+        "https://vidara.to/e/CmWLD9ndbcnhv"
+      ]
+    },
+    {
+      "id": 10725,
+      "tmdbId": 1146058,
+      "title": "El pez pucheros",
+      "year": "2026",
+      "rating": "5.8",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Aventura",
+        "Comedia"
+      ],
+      "overview": "Cuando se produce una catástrofe, el huraño y susceptible Pez Pucheros y su hiperactivo compañero, el dragón marino Pip, deben embarcarse en una aventura en busca de un pez mítico que les conceda el deseo de salvar sus hogares.",
+      "poster": "https://image.tmdb.org/t/p/w500/y1pNpAeVi4hmAV2R1qT10rt9UdJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6qQQhhF87Rm1z2TYhXAmoPiEHME.jpg",
+      "urls": [
+        "https://streamwish.to/e/2mge1khk8hv4",
+        "https://vidhidepro.com/v/kztuo795whln",
+        "https://vidara.to/e/TUrQhVl74h71R"
+      ]
+    },
+    {
+      "id": 10726,
+      "tmdbId": 1570467,
+      "title": "Frecuencia explosiva",
+      "year": "2026",
+      "rating": "8.0",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Sigue una operación israelí encubierta dirigida a Hezbolá donde miles de localizador y walkie-talkies en posesión de sus operativos explotaron simultáneamente en el Líbano.",
+      "poster": "https://image.tmdb.org/t/p/w500/4sIRIKRO4QJgSQKb0ALTk7kUveU.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg",
+      "urls": [
+        "https://streamwish.to/e/4t1cghbgjtsj",
+        "https://vidhidepro.com/v/ai06xwpwnsqp",
+        "https://vidara.to/e/S8aHSUV84GmYn"
+      ]
+    },
+    {
+      "id": 10727,
+      "tmdbId": 1263337,
+      "title": "En el corazón de la bestia",
+      "year": "2026",
+      "rating": "7.3",
+      "genres": [
+        "Aventura",
+        "Suspense"
+      ],
+      "overview": "Tras sobrevivir a un brutal accidente aéreo, el oficial de las Fuerzas Especiales James Belmont y su perro de combate Odín intentarán regresar a la civilización desde un remoto lugar en medio de los parajes salvajes de Alaska.",
+      "poster": "https://image.tmdb.org/t/p/w500/ya8iLCNyoVpBO7B7JrNJVj3g7tK.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/kpqsljPQtWqPKJBTAEtoXtQZ9Ko.jpg",
+      "urls": [
+        "https://streamwish.to/e/zeju9laqdp33",
+        "https://vidhidepro.com/v/qao9ldp92lvl",
+        "https://vidara.to/e/S3ZfvMvLMWVnO"
+      ]
+    },
+    {
+      "id": 10728,
+      "tmdbId": 1630420,
+      "title": "¡Vaya numerito!",
+      "year": "2026",
+      "rating": "6.3",
+      "genres": [
+        "Acción",
+        "Aventura",
+        "Comedia"
+      ],
+      "overview": "En su día, Winai fue un gran policía, de esos que no se amedrentan ante nada. Ahora está retirado, pero su memoria empieza a devolverlo a sus años de gloria… y a una vieja cuenta pendiente con el archienemigo al que persiguió toda su vida. Convencido de que ha llegado el momento de volver a impartir justicia, se enfunda otra vez el uniforme. Para protegerlo, su hija Woranuch, una actriz en horas bajas, se ve obligada a unir fuerzas con su pandilla de antiguos actores infantiles y con su ex, el sargento Toy, un joven agente de tráfico. Juntos montan el papel de sus vidas: misiones falsas, situaciones imposibles y todo un espectáculo pensado para mantener a Winai a salvo. Pero la farsa se convierte en un caos cuando Sua Hao, su verdadero archienemigo, reaparece y empieza a cometer delitos de verdad.",
+      "poster": "https://image.tmdb.org/t/p/w500/bHZ0o9nXyHS9aw4jnJjV6BbGB8T.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5pMZA0EdgE66jcSCkfDCAtWiizk.jpg",
+      "urls": [
+        "https://streamwish.to/e/m3490ehnboy1",
+        "https://vidhidepro.com/v/ymy5o3xum5fj",
+        "https://vidara.to/e/yMNH9UwTbfMw1"
+      ]
+    },
+    {
+      "id": 10729,
+      "tmdbId": 1480574,
+      "title": "Hazte el muerto",
+      "year": "2026",
+      "rating": "5.7",
+      "genres": [
+        "Suspense",
+        "Crimen"
+      ],
+      "overview": "Un hombre planea fingir su muerte y culpar al amante de su esposa por dinero del seguro. Ella trama matarlo de verdad y quedarse todo, iniciando un juego mortal.",
+      "poster": "https://image.tmdb.org/t/p/w500/AhHDhqLU4817cPc6crmc45vCK55.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "urls": [
+        "https://streamwish.to/e/1zx8g7nbj6oq",
+        "https://vidhidepro.com/v/uc1otvr167l6",
+        "https://vidara.to/e/VKLkiTBb41Sfo"
+      ]
+    },
+    {
+      "id": 10730,
+      "tmdbId": 19543,
+      "title": "Anaconda 4: Rastro de sangre",
+      "year": "2009",
+      "rating": "4.6",
+      "genres": [
+        "Aventura",
+        "Terror",
+        "Suspense",
+        "Película de TV"
+      ],
+      "overview": "Una cría de anaconda, genéticamente mejorada, se ha regenerado y crece monstruosamente. La cría sedienta de sangre es aparentemente invencible, y se desliza entre explosiones y disparos para regenerarse y alimentarse insaciablemente de todo lo que se encuentre en su camino.",
+      "poster": "https://image.tmdb.org/t/p/w500/pxhih2VLhYoqUzNO459RhZtKBfl.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zzJxwLTX5QCWkWsq7RnRhNKFBBo.jpg",
+      "urls": [
+        "https://streamwish.to/e/xzqqb5v6jpfe",
+        "https://vidhidepro.com/v/auxliwmichwy",
+        "https://vidara.to/e/dsISMSkeRAfvV"
+      ]
+    },
+    {
+      "id": 10731,
+      "tmdbId": 13815,
+      "title": "Fresh",
+      "year": "1994",
+      "rating": "7.2",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Fresh es un niño de 12 años de Brooklyn que trafica con droga y pasa crack a los camellos locales. Fresh viaja a escondidas para jugar al ajedrez con su padre, un medio genio vagabundo al que tiene prohibido ver.",
+      "poster": "https://image.tmdb.org/t/p/w500/mAWeaWR3zSEyhvsDj3gMdVvNicz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rg0E4KETgFagjmoaucTnYDeWNVk.jpg",
+      "urls": [
+        "https://streamwish.to/e/j0awap4z5oe6",
+        "https://vidhidepro.com/v/r6dvstklxya4",
+        "https://vidara.to/e/dQLr1d4c8pYE1"
+      ]
+    },
+    {
+      "id": 10732,
+      "tmdbId": 248576,
+      "title": "Sanatorium",
+      "year": "2013",
+      "rating": "4.9",
+      "genres": [
+        "Terror",
+        "Misterio",
+        "Suspense"
+      ],
+      "overview": "Una fría noche de diciembre, un equipo de investigaciones paranormales ponen la mira en un sangriento sanatorio de Hillcrest para contestar a una vieja pregunta: ¿Hay vida después de la muerte? Hay rumores en la zona de niños desaparecidos, y el equipo encontrará la respuesta de la manera más cruda cuando miembros del equipo empiezan a desaparecer de forma misteriosa dejando una desconcertante evidencia tras de ellos.",
+      "poster": "https://image.tmdb.org/t/p/w500/jj7TMNaAztYYl64JpWRMVsJpBho.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/l4tkQijvUpycBHS3zMUkkV0KNDD.jpg",
+      "urls": [
+        "https://streamwish.to/e/jsytaj2rotxh",
+        "https://vidhidepro.com/v/9hywzqgcze9d",
+        "https://vidara.to/e/Qsrt0FCPM5gu5"
+      ]
+    },
+    {
+      "id": 10733,
+      "tmdbId": 17443,
+      "title": "Justicia para todos",
+      "year": "1979",
+      "rating": "7.1",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Un abogado debe defender a un juez corrupto acusado de violación. Se trata de un magistrado con el que tuvo serios problemas profesionales, pues en una ocasión se negó a admitir, por pequeñas formalidades, pruebas irrefutables que demostraban la inocencia de uno de sus clientes.",
+      "poster": "https://image.tmdb.org/t/p/w500/zNEaRi4Vsh0Fkk3CuweY5oue0Bp.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2Le14AZIvSfi08Cr2XA2UFJ8mdR.jpg",
+      "urls": [
+        "https://streamwish.to/e/09ncfd80qcnl",
+        "https://vidhidepro.com/v/s100klp37893",
+        "https://vidara.to/e/w3o5E3WJoQ9JL"
+      ]
+    },
+    {
+      "id": 10734,
+      "tmdbId": 10655,
+      "title": "Gettysburg",
+      "year": "1993",
+      "rating": "7.0",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "overview": "El 1 de julio de 1863, más de 150.000 soldados americanos esperaban el momento clave de su destino final, previo a la batalla más importante de la Guerra Civil Nortemericana, que tendrá lugar en Gettysburg. Basada en la novela ganadora del premio Pulitzer \"The Killer Angels\".",
+      "poster": "https://image.tmdb.org/t/p/w500/wxVlMW8GbiqXISqTeiPnJ76yA0g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ikwP1BTRHlqula7bbPtT7Hk0Fkq.jpg",
+      "urls": [
+        "https://streamwish.to/e/hpcu9c4vgttp",
+        "https://vidhidepro.com/v/00j92ow5jie7",
+        "https://vidara.to/e/5DwAfitzXdjRu"
+      ]
+    },
+    {
+      "id": 10735,
+      "tmdbId": 6341,
+      "title": "El Trueno Azul",
+      "year": "1983",
+      "rating": "6.3",
+      "genres": [
+        "Drama",
+        "Acción",
+        "Suspense"
+      ],
+      "overview": "Los Ángeles, California. El oficial Murphy, un veterano piloto de helicóptero de la Policía Metropolitana que sufre un grave trauma debido a las duras experiencias que vivió durante la guerra de Vietnam, y Lymangood, su ingenioso nuevo compañero, reciben el encargo de probar un avanzado y fuertemente armado helicóptero experimental conocido como Trueno Azul.",
+      "poster": "https://image.tmdb.org/t/p/w500/KVCOAU6ilJBSZHipAY4gLvxQeo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jmHM6qTdb9WuKkwywDhPdXeQdav.jpg",
+      "urls": [
+        "https://streamwish.to/e/cqgasrp75kmp",
+        "https://vidhidepro.com/v/m4zfoam1xyxy",
+        "https://vidara.to/e/gpEb1VfLuXtPT"
+      ]
+    },
+    {
+      "id": 10736,
+      "tmdbId": 13193,
+      "title": "Salvados",
+      "year": "2004",
+      "rating": "6.4",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Mary (Jean Malone) quiere hacer un acto de buena voluntad \"divina\", como \"curar\" a su novio gay... mediante el sexo. Pero el resultado tiene poco de celestial, y de ser popular en el instituto ultrareligioso donde estudia Mary pasa a pertenecer al grupo de \"desplazados\".",
+      "poster": "https://image.tmdb.org/t/p/w500/peegz6HOxgx0ngwD3NTgEl3ziKc.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ehy1Q7v1xnmi9E55jQ9X7OX2Dr1.jpg",
+      "urls": [
+        "https://streamwish.to/e/11g3sltgmo3k",
+        "https://vidhidepro.com/v/epoydg9he50q",
+        "https://vidara.to/e/0acxko4lKX7F4"
+      ]
+    },
+    {
+      "id": 10737,
+      "tmdbId": 13653,
+      "title": "El aura",
+      "year": "2005",
+      "rating": "7.0",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Un introvertido taxidermista tiene una extraña afición: planificar en su mente atracos perfectos, infalibles gracias a su inteligencia, que él considera superior. El azar hace que un día por fin tenga la oportunidad de llevar a cabo su fantasía, aunque el hecho de sufrir de epilepsia vaya a jugar en su contra.",
+      "poster": "https://image.tmdb.org/t/p/w500/1mHxd9DQLVTLJzWQObgsuewn2kx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fvl1geY63c1xoa6r6iRPARGJdJY.jpg",
+      "urls": [
+        "https://streamwish.to/e/8e1ceiscs773",
+        "https://vidhidepro.com/v/us41kao9m0up",
+        "https://vidara.to/e/krEZizEQW5KhR"
+      ]
+    },
+    {
+      "id": 10738,
+      "tmdbId": 1294189,
+      "title": "La mangosta",
+      "year": "2026",
+      "rating": "5.6",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "overview": "Acusado de un delito que no cometió y sin nada que perder, un héroe de guerra llamado Ryan «Fang» Flanagan se enfrenta a las agresivas fuerzas del orden en una persecución en coche por todo el país, con la ayuda de sus compañeros de armas y de un público comprensivo que anima su huida.",
+      "poster": "https://image.tmdb.org/t/p/w500/2UkYw2GCXif38KoX3vDFNZnVlbi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
+      "urls": [
+        "https://streamwish.to/e/2wpko9mzx4td",
+        "https://vidhidepro.com/v/bk2je93wps5y",
+        "https://vidara.to/e/b0U7cxROAmmZO",
+        "https://streamwish.to/e/97iuhgvxrp4g",
+        "https://vidhidepro.com/v/khwmrzvz6ghc",
+        "https://vidara.to/e/juHLXJWSYFpDh"
+      ]
+    },
+    {
+      "id": 10739,
+      "tmdbId": 1570488,
+      "title": "La razón de estar contigo: Una Navidad perfecta",
+      "year": "2026",
+      "rating": "7.7",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "overview": "Una urgencia médica separa a la familia Goss y Winstead, su fiel perro, hará todo lo posible por reunirlos de nuevo antes de Nochebuena.",
+      "poster": "https://image.tmdb.org/t/p/w500/eixA3LDfxqMKpz2L8uIM1kTIJ8g.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+      "urls": [
+        "https://streamwish.to/e/pq1g9uuppcxr",
+        "https://vidhidepro.com/v/5sgefsqcks0y",
+        "https://vidara.to/e/QWt9zEoJQxfWR",
+        "https://streamwish.to/e/7cumvnnab4ac",
+        "https://vidhidepro.com/v/dimuohtmfi1v",
+        "https://vidara.to/e/DOHfVzh5WYT4r"
+      ]
+    },
+    {
+      "id": 10740,
+      "tmdbId": 17645,
+      "title": "Que el cielo la juzgue",
+      "year": "1945",
+      "rating": "7.5",
+      "genres": [
+        "Drama",
+        "Suspense",
+        "Romance"
+      ],
+      "overview": "Richard Harland (Cornel Wilde), un joven escritor, conoce en un tren a Ellen (Gene Tierney), una bellísima mujer con la que se casa pocos días después. La vida parece sonreírles, pero Ellen es tan posesiva, sus celos son tan enfermizos que no está dispuesta a compartir a Richard con nadie; tanto amigos como familiares representan para ella una amenaza de la que intentará librarse.",
+      "poster": "https://image.tmdb.org/t/p/w500/yXZ5cSA6CVU7rEbwmYS3rFM8W6b.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xev5ZxcOgXFRRJVgnHBt5fGifwb.jpg",
+      "urls": [
+        "https://streamwish.to/e/v2h0s37t19pg",
+        "https://vidhidepro.com/v/86byjqo8x0y8",
+        "https://vidara.to/e/236G2y0F1r8C1"
+      ]
+    },
+    {
+      "id": 10741,
+      "tmdbId": 1811136,
+      "title": "Academia Sobrenatural: El destino del Rey Dragón",
+      "year": "2026",
+      "rating": "8.0",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Aventura"
+      ],
+      "overview": "Después de ser expuestas como Marcadas por el Dragón, las gemelas Jessa y Mischa son perseguidas a través de continentes por ejecutores mortales. Cuando un antiguo hechicero revela un plan para destruir al Rey Dragón, Mischa debe hacer un sacrificio imposible —y Jessa debe confiar en el dragón que lleva dentro— para salvar su mundo",
+      "poster": "https://image.tmdb.org/t/p/w500/AwcvIFjIqOy9GNq33egvg6PIj0c.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7spzV6W7b9AimxudtGxRBAQCEUz.jpg",
+      "urls": [
+        "https://streamwish.to/e/9wyh90u7uyw9",
+        "https://vidhidepro.com/v/0xcx60ofm3xp",
+        "https://vidara.to/e/FdUVtdtpbcaco"
+      ]
+    },
+    {
+      "id": 10742,
+      "tmdbId": 1474225,
+      "title": "Viva",
+      "year": "2026",
+      "rating": "5.7",
+      "genres": [
+        "Comedia",
+        "Drama",
+        "Romance"
+      ],
+      "overview": "En un futuro marcado por la sequía extrema, Nora, una mujer a las puertas de los 40, enfrenta el retorno a su vida después de superar un cáncer de mama. Verá tambalear sus planes con la irrupción de Max, un chico de 23 años.",
+      "poster": "https://image.tmdb.org/t/p/w500/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uDgxGs0OW9ILPqFBAHIrQtMPdo8.jpg",
+      "urls": [
+        "https://streamwish.to/e/ubd612bc85oi",
+        "https://vidhidepro.com/v/zoqqux3rpnj4",
+        "https://streamwish.to/e/zxqq3w3pmx70",
+        "https://vidhidepro.com/v/ffu3dl3qmwuv",
+        "https://vidara.to/e/snhgpXZdveIyx"
+      ]
+    },
+    {
+      "id": 10743,
+      "tmdbId": 1329016,
+      "title": "Tony",
+      "year": "2026",
+      "rating": "7.4",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "overview": "Biopic del célebre chef Anthony Bourdain durante un verano en sus primeros años en la cocina mucho antes de la fama.",
+      "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/krECXoTSBzXezQA7KPPgdV3VBF3.jpg",
+      "urls": [
+        "https://streamwish.to/e/0u6r9dvwk17j",
+        "https://vidhidepro.com/v/7g582kr7d56m",
+        "https://vidara.to/e/dLKLZxmblbOVf",
+        "https://streamwish.to/e/q7piimgn099o",
+        "https://vidhidepro.com/v/3lrcb5s4kd88",
+        "https://vidara.to/e/6CkXyxKoygcMV"
+      ]
+    },
+    {
+      "id": 10744,
+      "tmdbId": 1279493,
+      "title": "Territorio salvaje",
+      "year": "2026",
+      "rating": "6.2",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "overview": "El dueño de un club nocturno está a punto de dejar atrás su peligroso pasado para volver a vivir con su novia. Cuando unos pistoleros enmascarados le roban y se ve acorralado por despiadados cárteles, llega un misterioso hombre interesado en comprar el negocio. Con el peligro acechándole por todos lados, deberá atravesar una mortífera red de engaños, poder y supervivencia, de la que escapar puede que ya no sea una opción.",
+      "poster": "https://image.tmdb.org/t/p/w500/8xwEJ5BGQz5CNS07RGjmQmiIoAS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9Bv4Oki9u3aKZxDCNDcU4N2mttb.jpg",
+      "urls": [
+        "https://streamwish.to/e/4aw26lm3e3gm",
+        "https://vidhidepro.com/v/tc7m8bafm05o",
+        "https://vidara.to/e/HuORLhyiE91FP"
+      ]
+    },
+    {
+      "id": 10745,
+      "tmdbId": 1465063,
+      "title": "La isla olvidada",
+      "year": "2026",
+      "rating": "8.0",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Fantasía",
+        "Comedia",
+        "Familia"
+      ],
+      "overview": "Dos amigas se quedan varadas en el místico mundo de Nakali, donde su único escape podría costarles su vida compartida de recuerdos.",
+      "poster": "https://image.tmdb.org/t/p/w500/s6zlUeVNSZcIFt0nBLGdrDbBMMH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cNICUho5uiAGkfCAQq1ihyaMla4.jpg",
+      "urls": [
+        "https://streamwish.to/e/qlu1uzafh8dp",
+        "https://vidhidepro.com/v/zzsy3t4ou88w",
+        "https://streamwish.to/e/8fask429be0e",
+        "https://vidhidepro.com/v/k5xajie4hln4",
+        "https://vidara.to/e/lKND9FuHoEMHt"
+      ]
+    },
+    {
+      "id": 10746,
+      "tmdbId": 1283515,
+      "title": "Verity. La sombra de un engaño",
+      "year": "2026",
+      "rating": "7.0",
+      "genres": [
+        "Misterio",
+        "Suspense"
+      ],
+      "overview": "Lowen Ashleigh es contratada como escritora fantasma por Jeremy Crawford para escribir las novelas de su esposa Verity, autora de bestsellers, impedida tras un accidente. Lowen descubre las inquietantes verdades de Verity mientras reside en casa de los Crawford para trabajar.",
+      "poster": "https://image.tmdb.org/t/p/w500/5j1YUuamobLACkzlkzvWfNuzFNg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "urls": [
+        "https://streamwish.to/e/faws87et4ybr",
+        "https://vidhidepro.com/v/qn0i6vyozaim",
+        "https://vidara.to/e/s6eFYhNnPuT2m"
+      ]
+    },
+    {
+      "id": 10747,
+      "tmdbId": 1727734,
+      "title": "Ali G: Kién es yo?",
+      "year": "2026",
+      "rating": "5.7",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Tras veinte años dedicados a «relajarse, fumar y follar», Ali G se queda atónito al descubrir que Julie, su novia de toda la vida, está embarazada de ocho meses. Ante la perspectiva de tener una boca más que alimentar, deja de holgazanear y pone rumbo a Estados Unidos para recuperar su antigua gloria... pero pronto se topa con adversarios que acabarán amenazando su propia existencia y la de su hijo.",
+      "poster": "https://image.tmdb.org/t/p/w500/hAEYrq657G7oeNWDQBnRNPZMlxh.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
+      "urls": [
+        "https://streamwish.to/e/ni8cy9udwns0",
+        "https://vidhidepro.com/v/3vy15rz1t0at",
+        "https://streamwish.to/e/onak1mjdww7h",
+        "https://vidhidepro.com/v/a514vftvlo19",
+        "https://vidara.to/e/oJsk3wWIHtvpB"
+      ]
+    },
+    {
+      "id": 10748,
+      "tmdbId": 1760311,
+      "title": "Barbie in the Nutcracker",
+      "year": "2026",
+      "rating": "1.0",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Fantasía",
+        "Aventura"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/dy9wDjQ7AT3S3vbAaj7Z9olQKfS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/aDc3Kd0nvII9feQjV0464jIO0ra.jpg",
+      "urls": [
+        "https://streamwish.to/e/ctl9nqwhbkum",
+        "https://vidhidepro.com/v/wsj1ygu321cg",
+        "https://vidara.to/e/K0cwlsrdv1LSb"
+      ]
+    },
+    {
+      "id": 10749,
+      "tmdbId": 1257147,
+      "title": "Mi mejor amiga",
+      "year": "2026",
+      "rating": "7.6",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Ante la menopausia y la ansiedad por tener los nidos vacíos, las amigas Julia y Clara deciden viajar juntas para visitar a sus hijas que están en un programa de intercambio en el extranjero.",
+      "poster": "https://image.tmdb.org/t/p/w500/dPwhIzaZb9zwKoUg4KMuBGEPVjg.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q5IF3IHgKC4cQqQCp0VjllNkJp6.jpg",
+      "urls": [
+        "https://streamwish.to/e/dkezwflybtqo",
+        "https://vidhidepro.com/v/y6k5h6wz9rrk",
+        "https://vidara.to/e/1ogOfJE9WaCtD"
+      ]
+    },
+    {
+      "id": 10750,
+      "tmdbId": 1140521,
+      "title": "El árbol muy muy lejano",
+      "year": "2026",
+      "rating": "6.7",
+      "genres": [
+        "Aventura",
+        "Familia",
+        "Fantasía"
+      ],
+      "overview": "Polly, Tim, y sus tres hijos son una familia moderna que se ve obligada a mudarse a la remota campiña inglesa. Poco después de su llegada, los niños descubren un árbol mágico y a sus extraordinarios y excéntricos habitantes.",
+      "poster": "https://image.tmdb.org/t/p/w500/fpW5GntifGxAG7Js99Wdhq9K0s5.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3o7t1gF0wbXAtELCkIcYyPXoIxA.jpg",
+      "urls": [
+        "https://streamwish.to/e/i4ax8tyaypyj",
+        "https://vidhidepro.com/v/2oqecjmq1jw8",
+        "https://vidara.to/e/eGTA3R5ErDgKS"
+      ]
+    },
+    {
+      "id": 10751,
+      "tmdbId": 1813355,
+      "title": "La historia de Derry",
+      "year": "2026",
+      "rating": "6.8",
+      "genres": [
+        "Drama",
+        "Terror",
+        "Misterio"
+      ],
+      "overview": "Siglos antes de Pennywise, tres jóvenes se adentran en el Bosque del Oeste, donde se topan con un aterrador espíritu ancestral.",
+      "poster": "https://image.tmdb.org/t/p/w500/5P2wp3vAGnHQvzUiJQDKxhQ3jZm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8vky6e0D4dSZMlxHWXBIRRFP1Pb.jpg",
+      "urls": [
+        "https://streamwish.to/e/sz3zfu545ims",
+        "https://vidhidepro.com/v/wy568x24cqoq",
+        "https://streamwish.to/e/50gk2lciz4e9",
+        "https://vidhidepro.com/v/eyrpk1p3oy8n"
+      ]
+    },
+    {
+      "id": 10752,
+      "tmdbId": 1128204,
+      "title": "Feed",
+      "year": "2026",
+      "rating": "6.6",
+      "genres": [
+        "Terror"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/7rbcPfN9nOWMCTbeIJvTed5prBi.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4ZeaWA6DzFVOjWTi70b9ZAaQktf.jpg",
+      "urls": [
+        "https://streamwish.to/e/nf2ma3873w0o",
+        "https://vidhidepro.com/v/18pnr6cry3gy"
+      ]
+    },
+    {
+      "id": 10753,
+      "tmdbId": 1789549,
+      "title": "El regalo de cumpleaños",
+      "year": "2026",
+      "rating": "6.6",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Marlene Frischmann (Jeanne Goursaud) quiere celebrar por todo lo alto el cumpleaños de su hijo Theo (Levin Wopp) y lo tiene todo preparado en la elegante casa de campo de su hermano: globos, una tarta sin gluten, una piñata e incluso animales salvajes prometen convertir el día en algo inolvidable. Pero la celebración, preparada con todo el cariño, no tarda en convertirse en una pesadilla desternillante, con acaloradas discusiones sobre la crianza, los modelos de masculinidad y los principios educativos. Tampoco ayudan precisamente a poner orden su alborotador hermano banquero Timo (Edin Hasanović), su excéntrico y desorientado padre Hans (Heiner Lauterbach), su compañera Jenny (Amal Keller), una idealista empeñada en salvar el mundo, y un regalo muy especial. Entre una familia de lo más disfuncional, madres helicóptero obsesionadas con controlarlo todo y la anarquía infantil, la fiesta acaba sumida en el caos.",
+      "poster": "https://image.tmdb.org/t/p/w500/iY3gOboOdUdLAJPDQ93WR3AsFce.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/eBtITrrdFo1EG7t6TSG5U5c4P2e.jpg",
+      "urls": [
+        "https://streamwish.to/e/el6mc1lzel5k",
+        "https://vidhidepro.com/v/9gvtmn36qk2m"
+      ]
+    },
+    {
+      "id": 10754,
+      "tmdbId": 1428990,
+      "title": "This Is Not a Test",
+      "year": "2026",
+      "rating": "5.8",
+      "genres": [
+        "Suspense",
+        "Terror"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/w9hlWR9jOVQPiWuMrWqDBirkfmI.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dydvEc82Z6ptEx3aAubzJawesiQ.jpg",
+      "urls": [
+        "https://streamwish.to/e/nrzsw8y0wi34",
+        "https://vidhidepro.com/v/vmn5ss8bsv2n"
+      ]
+    },
+    {
+      "id": 10755,
+      "tmdbId": 1507696,
+      "title": "Apocalipsis Z: Nuevo mundo",
+      "year": "2026",
+      "rating": "6.2",
+      "genres": [
+        "Acción",
+        "Suspense",
+        "Terror"
+      ],
+      "overview": "Tras el brote del virus TSJ, las Islas Canarias son el último refugio de Europa. Cuando una misión viaja a Madrid en busca de suministros, Roberto se une al equipo con dudosas intenciones. Rodeados de infectados y lealtades divididas, deberán luchar por sobrevivir mientras afrontan un dilema moral: salvarse a sí mismos o arriesgarlo todo por lo que queda de humanidad.",
+      "poster": "https://image.tmdb.org/t/p/w500/c5LakPnLfzydW4YFUKfPeiODiWu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/o3XwuDUj0n8qnK91p6q8LKfr6rj.jpg",
+      "urls": [
+        "https://streamwish.to/e/cds4tiv1vin8",
+        "https://vidhidepro.com/v/hul45reqgl89"
+      ]
+    },
+    {
+      "id": 10756,
+      "tmdbId": 1393056,
+      "title": "Mickey's Slayhouse",
+      "year": "2025",
+      "rating": "7.6",
+      "genres": [
+        "Terror"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/s6ts9TOGZm41FcL4kmSGV8m1XNr.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/wFpNYYrdUsx4h5HzjBCWqr9yL6K.jpg",
+      "urls": [
+        "https://streamwish.to/e/lvzyxsmkpefk",
+        "https://vidhidepro.com/v/bio0qxi84dsa"
+      ]
+    },
+    {
+      "id": 10757,
+      "tmdbId": 1541477,
+      "title": "Nosotros, pero un poco mejor",
+      "year": "2026",
+      "rating": "5.9",
+      "genres": [
+        "Drama",
+        "Comedia"
+      ],
+      "overview": "Una mujer llega a Roma en 1965, huyendo de un marido maltratador y de acusaciones como el adulterio y el abandono del domicilio conyugal, dejando atrás a su hija recién nacida.",
+      "poster": "https://image.tmdb.org/t/p/w500/bxIjfl7NFM9ON8m38bsFhwYaTKC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/9uU3523A14KJ90Jr8pQx0NGGIgb.jpg",
+      "urls": [
+        "https://streamwish.to/e/y0p4u7za4usm",
+        "https://vidhidepro.com/v/vebwgg2p8ond",
+        "https://streamwish.to/e/blwokxlkmks6",
+        "https://vidhidepro.com/v/hcct0y0f3ju5"
+      ]
+    },
+    {
+      "id": 10758,
+      "tmdbId": 901060,
+      "title": "Seven Cemeteries",
+      "year": "2024",
+      "rating": "5.1",
+      "genres": [
+        "Terror",
+        "Acción",
+        "Fantasía",
+        "Suspense"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/jHdmMiS35fN0zLJBXNg3VHLJk9y.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tDOVQe5RFwd9l8Es7A0EOqzo011.jpg",
+      "urls": [
+        "https://streamwish.to/e/i7pk9j6pu63h",
+        "https://vidhidepro.com/v/7xqlshucxvyw"
+      ]
+    },
+    {
+      "id": 10759,
+      "tmdbId": 1284777,
+      "title": "أوسكار: عودة الماموث",
+      "year": "2025",
+      "rating": "8.6",
+      "genres": [
+        "Fantasía",
+        "Familia",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/oIMZzqP9scAxPOrlOYA5Vw9nlZn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/6BnaQXB9C48LaPw0WaKr05W3d0I.jpg",
+      "urls": [
+        "https://streamwish.to/e/hyb9nlugfn4x",
+        "https://vidhidepro.com/v/9bxqjozyzvad"
+      ]
+    },
+    {
+      "id": 10760,
+      "tmdbId": 1481603,
+      "title": "Hold the Fort",
+      "year": "2025",
+      "rating": "6.2",
+      "genres": [
+        "Terror",
+        "Comedia"
+      ],
+      "overview": "La película sigue a Lucas y Jenny, quienes creen que su vida finalmente está tomando forma cuando la pareja se convierte en propietaria de una vivienda. Sin embargo, no saben que su nueva casa trae consigo una gran desventaja. Lucas y Jenny pronto se ven envueltos en una lucha por sus vidas al verse atrapados en una batalla entre la Asociación de Propietarios y una avalancha de monstruos infernales. Esta comedia de terror aborda la actual preocupación de ser propietario de una vivienda y la convierte en una emocionante aventura llena de acción.",
+      "poster": "https://image.tmdb.org/t/p/w500/52d0TSCPYg6B6wQo8DCAoBdVsi4.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/2Czzw6qOeYAWhWnFEx8WSmA0E8F.jpg",
+      "urls": [
+        "https://streamwish.to/e/v1njhl65nkzj",
+        "https://vidhidepro.com/v/mm8ph9juexem"
+      ]
+    },
+    {
+      "id": 10761,
+      "tmdbId": 1480856,
+      "title": "Hanging by a Wire",
+      "year": "2026",
+      "rating": "7.0",
+      "genres": [
+        "Documental"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/bjuAx0fTZMOBIcH6v6oPbge4P6V.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/q90G7OV76xR7NOHu8m19iaudHO1.jpg",
+      "urls": [
+        "https://streamwish.to/e/9smkllwionog",
+        "https://vidhidepro.com/v/9z3c9pr3x6kf"
+      ]
+    },
+    {
+      "id": 10762,
+      "tmdbId": 1780005,
+      "title": "Contra el huracán",
+      "year": "2026",
+      "rating": "7.5",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "En medio del mar, Wirpul y su hermanastro Candi luchan por sobrevivir cuando una inesperada tormenta se convierte en el huracán Otis, de categoría 5, frente a las costas de Acapulco.",
+      "poster": "https://image.tmdb.org/t/p/w500/lFaMt4I8LiQAGW9Rb5gfGFXbvOY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cpNMIRCrDl0sxDL1tHBzfWi0UZC.jpg",
+      "urls": [
+        "https://streamwish.to/e/a7gccg5wd3xa",
+        "https://vidhidepro.com/v/ztlc2o6ebie4"
+      ]
+    },
+    {
+      "id": 10763,
+      "tmdbId": 1596275,
+      "title": "Drive: Los farsantes",
+      "year": "2026",
+      "rating": "7.7",
+      "genres": [
+        "Romance",
+        "Suspense"
+      ],
+      "overview": "Una joven mecánica de coches de carreras finge estar comprometida con la estrella más escandalosa del mundo del automovilismo: oficialmente, por su reputación; pero, en secreto, para tener la oportunidad de ponerse al volante. Pronto, la mentira amenaza con lo destruir todo.",
+      "poster": "https://image.tmdb.org/t/p/w500/dL0nwYw4CC0164W4kM663Rgi1ZL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hbz4aeVsjnKb2HRoFbbr46Egh8y.jpg",
+      "urls": [
+        "https://streamwish.to/e/2zlxz5mng4fl",
+        "https://vidhidepro.com/v/st9c8ghbf514",
+        "https://streamwish.to/e/6fb3qk9j7m6e",
+        "https://vidhidepro.com/v/1cxp76qfdmh6"
+      ]
+    },
+    {
+      "id": 10764,
+      "tmdbId": 1447879,
+      "title": "Mallorca confidencial",
+      "year": "2026",
+      "rating": "5.9",
+      "genres": [
+        "Crimen",
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Mallorca, año 2007. La Chusa, matriarca de un poblado chabolista, maneja el mercado de la droga con el apoyo de vecinos, traficantes y policías. Pero cuando sufre un sustancioso robo, ve cómo se tambalea su poder y su familia.",
+      "poster": "https://image.tmdb.org/t/p/w500/v2kPpCxw4Dr2CLsOt6Yco1mS4LY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3oLQ7vyfhvqANR51bnukJZG80TD.jpg",
+      "urls": [
+        "https://streamwish.to/e/gz19b09hd27n",
+        "https://vidhidepro.com/v/ngn1au9llpzz",
+        "https://streamwish.to/e/f98ldtirmym9",
+        "https://vidhidepro.com/v/kk89ogua5ph4"
+      ]
+    },
+    {
+      "id": 10765,
+      "tmdbId": 1503762,
+      "title": "Sentido y sensibilidad",
+      "year": "2026",
+      "rating": "7.3",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "overview": "Una historia de amor, familia y hermandad basada en *Sentido y sensibilidad* de Jane Austen.",
+      "poster": "https://image.tmdb.org/t/p/w500/9BvQHFAQ3BhKk5NSYxtYSMn5lrb.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "urls": [
+        "https://streamwish.to/e/ujctwmz7tdn3",
+        "https://vidhidepro.com/v/2qdbebca5ubq"
+      ]
+    },
+    {
+      "id": 10766,
+      "tmdbId": 1529400,
+      "title": "La vida es",
+      "year": "2026",
+      "rating": "5.2",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/h2HLCGEW9dW2vep1njbucVfBzBO.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fxWUt3IeSLr53T6fcnhMb1m7kM0.jpg",
+      "urls": [
+        "https://streamwish.to/e/b1778trcfz87",
+        "https://vidhidepro.com/v/x1p7nsq8l1qb"
+      ]
+    },
+    {
+      "id": 10767,
+      "tmdbId": 1426306,
+      "title": "Titán: La tragedia de OceanGate",
+      "year": "2025",
+      "rating": "7.1",
+      "genres": [
+        "Documental",
+        "Drama"
+      ],
+      "overview": "El submarino Titán de OceanGate implosionó en 2023 durante una inmersión a los restos del Titanic. Este documental narra cómo una visión ambiciosa acabó en tragedia.",
+      "poster": "https://image.tmdb.org/t/p/w500/9xTBAMbuADcxvwcAB4hiSDPVv9x.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cBRDacpg1Q6ZOKSxrOhhgkKx9NI.jpg",
+      "urls": [
+        "https://streamwish.to/e/j9mhzoph4rqn",
+        "https://vidhidepro.com/v/s21ymokc4oda"
+      ]
+    },
+    {
+      "id": 10768,
+      "tmdbId": 1484913,
+      "title": "El ases",
+      "year": "2026",
+      "rating": "5.8",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Con la vida de su hija en juego, un prestigioso abogado no tiene más remedio que defender a un hombre al que considera culpable y se ve obligado a acallar su conciencia.",
+      "poster": "https://image.tmdb.org/t/p/w500/2WP3AFHdceval0tsvndxENylzxu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/uy16Ktm9blPb1DAoN6h5MwlBJ6V.jpg",
+      "urls": [
+        "https://streamwish.to/e/a1y836htjm8y",
+        "https://vidhidepro.com/v/l7kh541nmswk"
+      ]
+    },
+    {
+      "id": 10769,
+      "tmdbId": 1662858,
+      "title": "Marea oscura",
+      "year": "2026",
+      "rating": "7.2",
+      "genres": [
+        "Suspense"
+      ],
+      "overview": "Una ambiciosa ecologista regresa a Ameland, la isla holandesa de su infancia, solo para descubrir una peligrosa red de contrabando de drogas que opera en la zona. Atrapada en una espiral de amenazas y secretos familiares, se verá obligada a tomar una difícil decisión: exponer la verdad a las autoridades o guardar silencio para proteger a sus seres queridos.",
+      "poster": "https://image.tmdb.org/t/p/w500/zvUwP8dgoDRhlsuWdSmMxMDl6bx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vdGafAruKcmtR8jNjk5OpVDXUpX.jpg",
+      "urls": [
+        "https://streamwish.to/e/ejfrl3vz4rbs",
+        "https://vidhidepro.com/v/udbe9ubdzxgq"
+      ]
+    },
+    {
+      "id": 10770,
+      "tmdbId": 1802674,
+      "title": "Hot Wheels ¡A correr!: El ataque del T-Rex",
+      "year": "2026",
+      "rating": "7.3",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Acción"
+      ],
+      "overview": "Cuando un gigantesco tiranosaurio amenaza la ciudad de Hot Wheels, Coop y sus amigos deben correr contrarreloj para rescatar a sus habitantes y salvar el día.",
+      "poster": "https://image.tmdb.org/t/p/w500/7U9AeL58qz0Rx3w4ywCRCuiId5D.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dK69ml1Y34MrEovK4ZyizRiWbEH.jpg",
+      "urls": [
+        "https://streamwish.to/e/dlhuo9qdpf14",
+        "https://vidhidepro.com/v/dpq0t7i7w8dy",
+        "https://streamwish.to/e/3agvlcxag0xb",
+        "https://vidhidepro.com/v/brm8bhojp7yp"
+      ]
+    },
+    {
+      "id": 10771,
+      "tmdbId": 1589799,
+      "title": "La aventura en el tiempo de Bob y Patricio",
+      "year": "2025",
+      "rating": "8.0",
+      "genres": [
+        "Animación",
+        "Familia",
+        "Comedia",
+        "Película de TV"
+      ],
+      "overview": "Cuando el armario del tiempo de Patrick se estropea, la historia de Bob Esponja es reescrita por intrusos que viajan en el tiempo.",
+      "poster": "https://image.tmdb.org/t/p/w500/zbe0HYjglbRC815pal1MdPYzzb3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/5lalD90RjKDHievqTAlGOPFSaFE.jpg",
+      "urls": [
+        "https://streamwish.to/e/ijwn0foedo5f",
+        "https://vidhidepro.com/v/m6y3d8xmwi8d"
+      ]
+    },
+    {
+      "id": 10772,
+      "tmdbId": 1453407,
+      "title": "Noche fatídica",
+      "year": "2026",
+      "rating": "5.8",
+      "genres": [
+        "Suspense",
+        "Crimen"
+      ],
+      "overview": "La noche de un policía corrupto y atormentado se sale de madre cuando un acto de compasión involuntario hacia una chica herida lo arrastra a una peligrosa red criminal.",
+      "poster": "https://image.tmdb.org/t/p/w500/un3NZLu9lMneHtRlzdaMonF7qHY.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8I4YFWgi9IZW4VUi398A0BqLnm.jpg",
+      "urls": [
+        "https://streamwish.to/e/wp8l72xam6h4",
+        "https://vidhidepro.com/v/orpru6pcztty"
+      ]
+    },
+    {
+      "id": 10773,
+      "tmdbId": 1551205,
+      "title": "Viaje al país de los blancos",
+      "year": "2026",
+      "rating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Ousman Umar, un joven de Ghana fascinado por el misterioso “país de los blancos”, abandona su aldea y pone rumbo a Europa. Cuando llega a Barcelona, tras una dura travesía de varios años, el sueño que lo impulsó se desvanece entre el rechazo y la soledad. Hasta que conoce a Montse, que le acoge en su familia y le ofrece, además de amor y apoyo, la posibilidad de un futuro. Ousman no solo la aprovecha, sino que la transforma en algo mucho mayor, decidido a que todo su viaje haya tenido un sentido. ‘Viaje al País de los Blancos’ está basada en una extraordinaria historia real de superación y amor en la que la bondad de las personas prevalece en un mundo hostil.",
+      "poster": "https://image.tmdb.org/t/p/w500/p6mn47aJXFp9VcipbTpY93cC32w.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/exGCmfVVLGkcqUV8gW1EoV9Bdax.jpg",
+      "urls": [
+        "https://streamwish.to/e/udr76vz7vvkt",
+        "https://vidhidepro.com/v/2xhequxb39y4",
+        "https://streamwish.to/e/72rgo37618tw",
+        "https://vidhidepro.com/v/dgvf27wgejrl"
+      ]
+    },
+    {
+      "id": 10774,
+      "tmdbId": 1480613,
+      "title": "La silla",
+      "year": "2026",
+      "rating": "7.2",
+      "genres": [
+        "Suspense",
+        "Terror"
+      ],
+      "overview": "Daniel Lonces es un joven escritor de novelas de misterio que ha conseguido todo lo que deseaba en la vida, (bueno casi todo). Ha alcanzado lo que siempre ha soñado: es popular, le requieren con frecuencia en los medios de comunicación, está casado con una mujer que le quiere, tiene un precioso niño pequeño y se dedica a lo que le gusta ¿qué más puede pedir?  Por supuesto, esta idílica (o quizá no tanto) existencia se verá inesperadamente truncada. Un día, realizando una pequeña prueba para una de sus novelas quedará accidentalmente atado a una silla sin posibilidad de soltarse. Poco a poco la situación se complicará de forma imprevisible y Daniel tendrá que luchar contra las circunstancias, en inferioridad de condiciones, para salvar su vida y la de los seres que ama. Una situación que progresivamente va adquiriendo tintes dramáticos, en una espiral de intriga, dolor y tensión.",
+      "poster": "https://image.tmdb.org/t/p/w500/9aAABL8r22S1bOSeknfjrODuKME.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/l2B2WTUqgePLN6kh9uLCYy63Pyk.jpg",
+      "urls": [
+        "https://streamwish.to/e/7ukg37v5qe5j",
+        "https://vidhidepro.com/v/05pfkjcul02n"
+      ]
+    },
+    {
+      "id": 10775,
+      "tmdbId": 1752312,
+      "title": "Papi Ricky: La Película",
+      "year": "2026",
+      "rating": "7.9",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
+      "backdrop": "",
+      "urls": [
+        "https://streamwish.to/e/u6wydp157q3b",
+        "https://vidhidepro.com/v/s5p3mbb44ny0"
+      ]
+    },
+    {
+      "id": 10776,
+      "tmdbId": 1422041,
+      "title": "La bola negra",
+      "year": "2026",
+      "rating": "8.0",
+      "genres": [
+        "Drama",
+        "Bélica"
+      ],
+      "overview": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+      "poster": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bDsmYvrzto7xrEwqDpLC3SPhn9A.jpg",
+      "urls": [
+        "https://streamwish.to/e/ab3b290ih9c1",
+        "https://vidhidepro.com/v/n7762jnus5v0"
+      ]
+    },
+    {
+      "id": 10777,
+      "tmdbId": 1657630,
+      "title": "El despertar",
+      "year": "2026",
+      "rating": "6.5",
+      "genres": [
+        "Terror",
+        "Acción",
+        "Bélica",
+        "Fantasía",
+        "Suspense"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
+      "urls": [
+        "https://streamwish.to/e/6nixbmprgs1f",
+        "https://vidhidepro.com/v/cazc2e0o3mm5"
+      ]
+    },
+    {
+      "id": 10778,
+      "tmdbId": 1451078,
+      "title": "Demonio ancestral",
+      "year": "2026",
+      "rating": "5.5",
+      "genres": [
+        "Fantasía",
+        "Comedia"
+      ],
+      "overview": "Tras pasar diez años en Estados Unidos, Veerababu regresa a casa para asistir a una boda y, sin saberlo, despierta un espíritu ancestral que exige sacrificios humanos.",
+      "poster": "https://image.tmdb.org/t/p/w500/vIyXdrVCgwHKLNCqU7TcLwLsqZF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hxCJcyDnR964ja5mzExvb8UlHLG.jpg",
+      "urls": [
+        "https://streamwish.to/e/qmq6b33w8vcf",
+        "https://vidhidepro.com/v/qv7i9c3ef1c9"
+      ]
+    },
+    {
+      "id": 10779,
+      "tmdbId": 1198654,
+      "title": "Bad Apples",
+      "year": "2026",
+      "rating": "6.9",
+      "genres": [
+        "Comedia",
+        "Suspense"
+      ],
+      "overview": "Una maestra de primaria con dificultades empieza a tomar decisiones cuestionables después de que uno de sus alumnos resulta herido.",
+      "poster": "https://image.tmdb.org/t/p/w500/qqxHpthIUuUQMOluPr8lGdetrxL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
+      "urls": [
+        "https://streamwish.to/e/cbb035r4tc4u",
+        "https://vidhidepro.com/v/jhfb1ucdo5tn"
+      ]
+    },
+    {
+      "id": 10780,
+      "tmdbId": 1015154,
+      "title": "Luciérnagas en El Mozote",
+      "year": "2025",
+      "rating": "8.7",
+      "genres": [
+        "Acción",
+        "Drama",
+        "Historia",
+        "Bélica"
+      ],
+      "overview": "La masacre de la aldea de El Mozote, en la provincia de Morazán (El Salvador), es considerada la peor atrocidad perpetrada por las fuerzas gubernamentales contra civiles en la historia moderna de América Latina. Un superviviente de diez años busca vengar la muerte de su familia y la destrucción de su pueblo.",
+      "poster": "https://image.tmdb.org/t/p/w500/cNFOpANYLJpq0q4rdKs0m2Zwdiu.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/i0YlPmyAfjxWJczVqK0MP88XKU4.jpg",
+      "urls": [
+        "https://streamwish.to/e/v62r2b2l13y7",
+        "https://vidhidepro.com/v/hf65d1ef1zfu"
+      ]
+    },
+    {
+      "id": 10782,
+      "tmdbId": 445466,
+      "title": "Idiots",
+      "year": "2026",
+      "rating": "6.3",
+      "genres": [
+        "Comedia",
+        "Crimen"
+      ],
+      "overview": "Dos delincuentes de poca monta son contratados para trasladar a un adolescente adinerado y problemático a rehabilitación, pero su trabajo, aparentemente sencillo, se complica y se convierte en caos, malas decisiones y planes cada vez más desesperados.",
+      "poster": "https://image.tmdb.org/t/p/w500/iPBQ9btO6VBX6z8qJUdKBwiEGo8.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/lneqlgbg3XUjNaeGYk8arhgzczo.jpg",
+      "urls": [
+        "https://streamwish.to/e/f47cuk4kjevq",
+        "https://vidhidepro.com/v/tm9efwej4bv8"
+      ]
+    },
+    {
+      "id": 10783,
+      "tmdbId": 1509717,
+      "title": "Todos los colores",
+      "year": "2026",
+      "rating": "7.3",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Belén, de 17 años, es la líder indiscutible de su grupo de amigas. Con un carácter arrollador, y su silla de ruedas, siempre consigue salirse con la suya. Pero con el fin del bachillerato a la vuelta de la esquina, todo empieza a cambiar. Sus amigas tienen la mirada puesta en el futuro y Belén teme quedarse atrás. Belén se sumerge en un momento vital de descubrimiento, de vínculos que se transforman, de deseos que despiertan y de emociones que se mezclan como si fuera una paleta con todos los colores a la vez.",
+      "poster": "https://image.tmdb.org/t/p/w500/fiXF1BmnMKSiIv6Gj9msRYhtvpv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/obzcZFtwtJ7Qckq8MmQj7q3ydWa.jpg",
+      "urls": [
+        "https://streamwish.to/e/knmq35w7xll8",
+        "https://vidhidepro.com/v/5vwptljgsydj"
+      ]
+    },
+    {
+      "id": 10784,
+      "tmdbId": 1244517,
+      "title": "Incautado: La lucha de Amanda Ogle",
+      "year": "2026",
+      "rating": "6.6",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Amanda Ogle vive en las calles de Seattle, refugiada en su viejo Toyota Camry. Cuando le roban el coche y las autoridades lo envían al depósito, se ve atrapada en una larga y desgastante lucha contra una burocracia tan implacable como indiferente. Lo que empieza como un intento desesperado por recuperar su único hogar termina convirtiéndose en un conmovedor relato sobre la resistencia, la dignidad y la fuerza de una mujer decidida a hacerse oír frente a un sistema que parece haberla olvidado.",
+      "poster": "https://image.tmdb.org/t/p/w500/brdQS2cD3kfxXncwuBYJmrBrRZF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/cRhOM5UDUpBV7EdpdXxkstpli86.jpg",
+      "urls": [
+        "https://streamwish.to/e/ti67hth5gl8u",
+        "https://vidhidepro.com/v/9rwh83wojrek"
+      ]
+    },
+    {
+      "id": 10785,
+      "tmdbId": 1381078,
+      "title": "El amor de tu vida",
+      "year": "2026",
+      "rating": "6.7",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "overview": "Maya, una enfermera de Boston de 26 años, abandona su vida y su matrimonio con Charlie tras la pandemia. Convertida en nómada digital en Portugal, conoce a Felix, con quien se muda a Inglaterra mientras afronta su identidad, sus deseos y la opción de volver a amar.",
+      "poster": "https://image.tmdb.org/t/p/w500/nqeDR6qGU8mqguQHRkAUg2ySBZv.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
+      "urls": [
+        "https://streamwish.to/e/b07chayjjq3q",
+        "https://vidhidepro.com/v/cw4hezsqegx0",
+        "https://streamwish.to/e/orj6iwrxni4w",
+        "https://vidhidepro.com/v/263gg662v23d"
+      ]
+    },
+    {
+      "id": 10786,
+      "tmdbId": 1759875,
+      "title": "La milicia",
+      "year": "2026",
+      "rating": "7.1",
+      "genres": [
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "Daniel sueña con unirse a la milicia local junto a su padre. Pero cuando su padre se convierte en el objetivo del sheriff, Daniel y sus amigos forman su propia milicia en un esfuerzo desesperado por salvarlo.",
+      "poster": "https://image.tmdb.org/t/p/w500/yUa5I0Wb4pVbKcrIRBYrLF4guje.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/twI5fNZrX4UnUVu8mAeO1P7VAUk.jpg",
+      "urls": [
+        "https://streamwish.to/e/7k94nn5qjlnt",
+        "https://vidhidepro.com/v/uhjx8724uxlx"
+      ]
+    },
+    {
+      "id": 10787,
+      "tmdbId": 1523145,
+      "title": "Tu corazón se romperá",
+      "year": "2026",
+      "rating": "7.9",
+      "genres": [
+        "Romance"
+      ],
+      "overview": "Polina, una estudiante de secundaria, encuentra un salvavidas inesperado frente al acoso que sufre en su nuevo instituto. Para frenar el bullying, sella un pacto con Bars, el cabecilla de los abusadores: él fingirá ser su novio y se convertirá en su protector, pero a cambio, ella tendrá que obedecerle en todo lo que él le pida.  Lo que empieza como un juego de supervivencia se complica cuando la química entre los dos se vuelve real. Sin embargo, su historia tiene los días contados: tanto sus familias como sus propios compañeros harán lo imposible por dinamitar una relación que nadie aprueba.",
+      "poster": "https://image.tmdb.org/t/p/w500/siSnG1h8JKkuHgM0RuOWLcNxSbz.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fRjy6zDeNjfzmjpKz8mElA9Aa6l.jpg",
+      "urls": [
+        "https://streamwish.to/e/rwlbknzywwcj",
+        "https://vidhidepro.com/v/3j2jxxsrhruu"
+      ]
+    },
+    {
+      "id": 10788,
+      "tmdbId": 1590206,
+      "title": "El estafador ruso",
+      "year": "2026",
+      "rating": "6.7",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "En Moscú, 1996, un joven banquero y su amigo, cautivados por la promesa de riqueza y poder, se ven atrapados en un inmenso esquema de malversación. Después de su arresto, enfrentan una dura realidad en una celda abarrotada, poniendo a prueba su determinación moral.",
+      "poster": "https://image.tmdb.org/t/p/w500/fdmSOAcF9X7urBv5A7THG57NyyW.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/sYzbBw2N9spLgOkUnJxHWwAHt06.jpg",
+      "urls": [
+        "https://streamwish.to/e/slqmx5j8br11",
+        "https://vidhidepro.com/v/ij2b8nut4pwo"
+      ]
+    },
+    {
+      "id": 10789,
+      "tmdbId": 1258151,
+      "title": "Kraken",
+      "year": "2025",
+      "rating": "7.3",
+      "genres": [
+        "Ciencia ficción",
+        "Drama",
+        "Acción"
+      ],
+      "overview": "Durante la Guerra Fría, un submarino doméstico se encuentra con el Kraken cerca de la costa de los Estados Unidos. Junto con el enemigo, el submarino soviético debe salvar al mundo de uno de los monstruos más terribles de los océanos.",
+      "poster": "https://image.tmdb.org/t/p/w500/3BK0RO4frAxh2eYb7nanRWOj73W.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/xWYGs7o0lExX7XzdwyCFLZJ5C1L.jpg",
+      "urls": [
+        "https://streamwish.to/e/okv54vyk7aj9",
+        "https://vidhidepro.com/v/hi5jm2ap3llb"
+      ]
+    },
+    {
+      "id": 10790,
+      "tmdbId": 1512493,
+      "title": "Lego Friends: Heartlake el musical",
+      "year": "2026",
+      "rating": "0.0",
+      "genres": [
+        "Fantasía",
+        "Música",
+        "Película de TV"
+      ],
+      "overview": "Una niña construye un mundo con sus piezas de Lego y, de pronto, aparece en Heartlake City, donde la esperan grandes aventuras y nuevas amistades.",
+      "poster": "https://image.tmdb.org/t/p/w500/6PMMEU8eHSN0TlPG6koC8EEvavx.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/AabTg6wBsygQYoyOqpbe6miWovJ.jpg",
+      "urls": [
+        "https://streamwish.to/e/psfpc6gdtkgz",
+        "https://vidhidepro.com/v/wem71m30c3ph",
+        "https://streamwish.to/e/p0u79iqbqc5y",
+        "https://vidhidepro.com/v/2geouabndp8i"
+      ]
+    },
+    {
+      "id": 10791,
+      "tmdbId": 1145899,
+      "title": "Marsupilami",
+      "year": "2026",
+      "rating": "6.3",
+      "genres": [
+        "Aventura",
+        "Comedia",
+        "Familia"
+      ],
+      "overview": "David debe entregar un paquete desde Sudamérica y descubre que transporta un bebé Marsupilami.",
+      "poster": "https://image.tmdb.org/t/p/w500/mfI37T2mbc7Zzv7ow8suQQlqMPy.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/qGPJ9AvOUpbpZjM6R7yqBDs4gsk.jpg",
+      "urls": [
+        "https://streamwish.to/e/1t3d1giro4mm",
+        "https://vidhidepro.com/v/h9ym91xkzsfh"
+      ]
+    },
+    {
+      "id": 10792,
+      "tmdbId": 1443576,
+      "title": "Los domingos",
+      "year": "2025",
+      "rating": "6.9",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "Ainara es una joven idealista y brillante de 17 años que, a priori, ha de decidir qué carrera universitaria estudiará. Sin embargo, la joven manifiesta que se siente cada vez más cerca de Dios y que está dispuesta a abrazar la vida de monja de clausura. La noticia pilla por sorpresa a toda la familia provocando un abismo y una prueba de fuego para todos.",
+      "poster": "https://image.tmdb.org/t/p/w500/kwpDm6qtON8pLCSY0C8MltMofEE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jVwvhKpw6a7c7JmHhMykKAn7buQ.jpg",
+      "urls": [
+        "https://streamwish.to/e/4iusr4xnjy3d",
+        "https://vidhidepro.com/v/70o9l6a3nwvn"
+      ]
+    },
+    {
+      "id": 10793,
+      "tmdbId": 1632981,
+      "title": "Haciendo amigos",
+      "year": "2026",
+      "rating": "7.7",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Antonio y Félix son una pareja de atracadores de poca monta que, huyendo de la policía tras atracar una joyería, se cruzan con Eva, monitora de un grupo de teatro formado por personas con discapacidad, que confunde a Félix con Ángel, un nuevo miembro del grupo al cual no conoce y al que están esperando. Aprovechando la confusión, Félix y Antonio consiguen escabullirse. Sin saber que les espera un retiro creativo de una semana con el entrañable grupo.",
+      "poster": "https://image.tmdb.org/t/p/w500/aOEKqiRldd6pvNNopdDUsMfnlmJ.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/rR0PEHlQU7pZEKxV1E9JYk7copr.jpg",
+      "urls": [
+        "https://streamwish.to/e/o8rqxtnqr03y",
+        "https://vidhidepro.com/v/puyezgc23u6t"
+      ]
+    },
+    {
+      "id": 10794,
+      "tmdbId": 1498036,
+      "title": "Tres de más",
+      "year": "2026",
+      "rating": "8.3",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Julia y Ernesto lo tienen todo: una relación envidiable, carreras de éxito y, sobre todo, una vida ideal sin hijos. Sin embargo, un día despiertan y se encuentran con tres niños que insisten en llamarlos mamá y papá. Su vida perfecta se ha esfumado. De la noche a la mañana tendrán que aprender a ser padres mientras tratan de descubrir de dónde han salido esos niños y cómo pueden librarse de ellos.",
+      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
+      "urls": [
+        "https://streamwish.to/e/24av36h8vvk9",
+        "https://vidhidepro.com/v/qkvz0z0nws7y"
+      ]
+    },
+    {
+      "id": 10795,
+      "tmdbId": 1446912,
+      "title": "Cada día nace un listo",
+      "year": "2026",
+      "rating": "5.7",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Toni Lomas alcanzó la fama cuando participó en un exitoso talent show. Ahora no tiene donde caerse muerto. Su situación cambia cuando Malena, un amor del pasado, le pone en contacto con Junior, el hijo de un rico empresario, para que robe un valioso cuadro de la casa familiar. Para llevar a cabo el golpe, Toni buscará dos aliados: la Mari y el Gallego, formando un equipo en el que cada uno persigue sus propios intereses.",
+      "poster": "https://image.tmdb.org/t/p/w500/h9MlIuR0HGdmY0T16C9Sy0LJ7l9.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/jvxp3EuQQI0UNYrVhxNeeSvauED.jpg",
+      "urls": [
+        "https://streamwish.to/e/758psf9xvc9h",
+        "https://vidhidepro.com/v/c8m8i2a4eqjk"
+      ]
+    },
+    {
+      "id": 10796,
+      "tmdbId": 1773759,
+      "title": "Solterísima también",
+      "year": "2026",
+      "rating": "4.4",
+      "genres": [
+        "Comedia",
+        "Romance"
+      ],
+      "overview": "Dineo y Noni, dos mejores amigas, tienen pensado salir juntas de fiesta, pero las cosas cambian cuando el novio de Noni le pide matrimonio de improviso.",
+      "poster": "https://image.tmdb.org/t/p/w500/xj9zvjuyt5MEhxjnbQbNCZDHR2l.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vVVTDymwLVogjz4JxoNv1BAfYCH.jpg",
+      "urls": [
+        "https://streamwish.to/e/fe80pdm8dmky",
+        "https://vidhidepro.com/v/d933bhcxtd1g"
+      ]
+    },
+    {
+      "id": 10797,
+      "tmdbId": 1487317,
+      "title": "Lo dejamos acá",
+      "year": "2026",
+      "rating": "7.6",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "overview": "Un psicoanalista de prestigio ya no cree en los métodos tradicionales de la terapia. Convencido de que el consultorio no alcanza, empieza a intervenir en secreto en la vida de sus pacientes y a cruzar los límites de la práctica, con resultados que parecen darle la razón. El esquema se complica cuando un escritor con bloqueo creativo llega a su consulta.",
+      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "urls": [
+        "https://streamwish.to/e/emxbo4i3p1pt",
+        "https://vidhidepro.com/v/estxixk6bcmf"
+      ]
+    },
+    {
+      "id": 10798,
+      "tmdbId": 1252037,
+      "title": "Der Tiger (El tanque)",
+      "year": "2025",
+      "rating": "7.1",
+      "genres": [
+        "Bélica",
+        "Acción",
+        "Drama"
+      ],
+      "overview": "Frente oriental, 1943: la dotación alemana de un tanque Tiger se embarca en una peligrosa misión tras las líneas enemigas. A medida que atraviesan la mortífera tierra de nadie, deberán enfrentarse al enemigo y a sus propios fantasmas del pasado.",
+      "poster": "https://image.tmdb.org/t/p/w500/td8bh7p876r36OF0P9PN7fitrCG.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vMxOmgmBGegjVObjlb8ugsjGgkD.jpg",
+      "urls": [
+        "https://streamwish.to/e/aj2qo6s6c2xj",
+        "https://vidhidepro.com/v/nc0ip6he3pu4",
+        "https://streamwish.to/e/quresb9tepte",
+        "https://vidhidepro.com/v/ch6zxinkvhdg"
+      ]
+    },
+    {
+      "id": 10799,
+      "tmdbId": 1288069,
+      "title": "Tenzing",
+      "year": "2026",
+      "rating": "8.2",
+      "genres": [
+        "Drama",
+        "Historia",
+        "Aventura"
+      ],
+      "overview": "Un hombre se embarca en una arriesgada expedición para, contra todo pronóstico, intentar cumplir el sueño de ser el primero en alcanzar la cima del Everest.",
+      "poster": "https://image.tmdb.org/t/p/w500/5i3qw2aDNQP6SWl2hNQaiIoUYHE.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+      "urls": [
+        "https://streamwish.to/e/4okkjzhfiae1",
+        "https://vidhidepro.com/v/vrkhbj8g9cll",
+        "https://streamwish.to/e/1biila9iwrwo",
+        "https://vidhidepro.com/v/uw8t5dv814c6"
+      ]
+    },
+    {
+      "id": 10800,
+      "tmdbId": 1561726,
+      "title": "Masterplan",
+      "year": "2026",
+      "rating": "6.8",
+      "genres": [
+        "Acción",
+        "Suspense"
+      ],
+      "overview": "Un legendario ladrón se propone robar la Mona Lisa y recluta a dos jóvenes para que le ayuden: Chiara, una experta en cibercrimen italiana, y Jay, un especialista en explosivos francés. Más tarde, les confiesa que es el padre de ambos. Tras una caótica reunión, los miembros de esta nueva familia deben aprender a trabajar juntos y a no matarse entre ellos para completar con éxito el robo del siglo.",
+      "poster": "https://image.tmdb.org/t/p/w500/pLLvKhqTngUispTyDofvoEDKrxa.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "urls": [
+        "https://streamwish.to/e/iep0tu879rpu",
+        "https://vidhidepro.com/v/notb7yarnqt2",
+        "https://streamwish.to/e/gd4p71dwp6gr",
+        "https://vidhidepro.com/v/rgfai57ilu96"
+      ]
+    },
+    {
+      "id": 10801,
+      "tmdbId": 1341138,
+      "title": "Relajadas y muy peligrosas",
+      "year": "2026",
+      "rating": "6.5",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Tres amigas se van a pasar el fin de semana a un spa, pero la estancia se convierte en un caos cuando se les une otra amiga, muy juerguista.",
+      "poster": "https://image.tmdb.org/t/p/w500/5iuGOFh2qRChIKEwdyLiyhIRQv3.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/ftFf9sfJq69xJ0AuiaIuDKBtfzg.jpg",
+      "urls": [
+        "https://streamwish.to/e/58np76drbm74",
+        "https://vidhidepro.com/v/lspvm8ixm34w"
+      ]
+    },
+    {
+      "id": 10802,
+      "tmdbId": 1623256,
+      "title": "La tormenta",
+      "year": "2026",
+      "rating": "6.1",
+      "genres": [
+        "Comedia",
+        "Drama"
+      ],
+      "overview": "Filip celebra sus 45 años invitando a su círculo de amigos a cenar en la lujosa finca que acaba de comprar junto a su mujer, situada en el norte de Suecia. Allí se desata una tormenta feroz e inesperada que deja a los invitados completamente atrapados en el interior.",
+      "poster": "https://image.tmdb.org/t/p/w500/7hzCmg7a8nb2K3VQtm36E1YehnH.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zN5mRDu6jOYt5EJGYGjhWgOGwor.jpg",
+      "urls": [
+        "https://streamwish.to/e/zf63ghjhptaz",
+        "https://vidhidepro.com/v/6ylu3y54ffsh"
+      ]
+    },
+    {
+      "id": 10803,
+      "tmdbId": 1564614,
+      "title": "Leviticus",
+      "year": "2026",
+      "rating": "6.8",
+      "genres": [
+        "Terror",
+        "Romance"
+      ],
+      "overview": "Dos adolescentes en un pequeño pueblo rural son atormentados por una violenta entidad sobrenatural que adopta la forma de la persona que más desean.",
+      "poster": "https://image.tmdb.org/t/p/w500/q4C2Kbc1eGOTCUdMetsjvhxUhMV.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/7y8zWGEjs7tresw4Hzkkf4TdkcL.jpg",
+      "urls": [
+        "https://streamwish.to/e/zy966ztthu60",
+        "https://vidhidepro.com/v/vbnvkk8g2wvg"
+      ]
+    },
+    {
+      "id": 10804,
+      "tmdbId": 1659389,
+      "title": "One Piece: Heroínas",
+      "year": "2026",
+      "rating": "7.0",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Acción"
+      ],
+      "overview": "Nami vuelve a la tienda cuando unos zapatos de mala calidad le hacen daño en los pies. El diseñador Lebno se ofrece a arreglarlos, a cambio de que ella desfile en su pasarela.",
+      "poster": "https://image.tmdb.org/t/p/w500/hbRXvcckbdKMhCea1JalPnSQQge.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/dQCBqCkoXz2PCqApTNXZ007QwNb.jpg",
+      "urls": [
+        "https://streamwish.to/e/mez35dds8c8j",
+        "https://vidhidepro.com/v/q4zz6cn5yaoh"
+      ]
+    },
+    {
+      "id": 10805,
+      "tmdbId": 1388977,
+      "title": "Llueve sobre Babel",
+      "year": "2026",
+      "rating": "7.6",
+      "genres": [
+        "Fantasía",
+        "Drama",
+        "Comedia"
+      ],
+      "overview": "En el bar Babel, donde vivos y muertos se mezclan, Dante busca recordar su pasado antes de que la Flaca, la Muerte en esta ciudad, cobre su deuda. Jacob esconde de su padre, un sacerdote fanático, su deseo de ser drag queen, mientras Uma, una gitana con su propia apuesta, intenta engañar a la Flaca para salvar a su hija. Entre pactos y desafíos, sus destinos chocan en una lucha contra lo inevitable.",
+      "poster": "https://image.tmdb.org/t/p/w500/o6IDuFe3bBUR46DQbTy4tRCvnuk.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/gmIQjFkhobVTkApuMljsMmewJzc.jpg",
+      "urls": [
+        "https://streamwish.to/e/eoi9x0jqkz2n",
+        "https://vidhidepro.com/v/077rwg514uaj"
+      ]
+    },
+    {
+      "id": 10806,
+      "tmdbId": 1786400,
+      "title": "Cars: Spooky Halloween Adventure",
+      "year": "2026",
+      "rating": "2.2",
+      "genres": [
+        "Animación",
+        "Familia"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/n6rYvDmGAbXs0rRveyUEDbgtdBC.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/3jwk8diiLMkGmQKPIBcjEHuSZhb.jpg",
+      "urls": [
+        "https://streamwish.to/e/4bv2bp2cgvh9",
+        "https://vidhidepro.com/v/cruz5wj7y8vu",
+        "https://streamwish.to/e/pdugufg0i59k",
+        "https://vidhidepro.com/v/qe7ex9anj67s"
+      ]
+    },
+    {
+      "id": 10807,
+      "tmdbId": 1700680,
+      "title": "Loco México Mágico",
+      "year": "2026",
+      "rating": "7.7",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/aLufkmtCKCHwN6zrfQQ1jaJae9T.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
+      "urls": [
+        "https://streamwish.to/e/9498z6833yb9",
+        "https://vidhidepro.com/v/sgppqku42xp5"
+      ]
+    },
+    {
+      "id": 10808,
+      "tmdbId": 1187326,
+      "title": "Tadeo Jones y La Lámpara Maravillosa",
+      "year": "2026",
+      "rating": "8.3",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Familia"
+      ],
+      "overview": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención. Mientras están de vacaciones en Londres, Sara sigue la pista hacia un objeto único: la lámpara maravillosa de Las mil y una noches. Y Momia, presa de los celos, pide un deseo: viajar en el tiempo hasta el momento en que era joven y todos le querían. Tadeo y Sara tienen que unir fuerzas para evitar que Momia cambie el curso de la historia y traer al grupo (Jeff, Belzoni y Ramona incluidos) de vuelta a casa, a su época. Esta nueva aventura los llevará a cruzar el Océano Atlántico desde Perú hasta Grecia, y de allí a lo más profundo de Oriente Medio, hasta la misma cueva de Ali Babá y los cuarenta ladrones.",
+      "poster": "https://image.tmdb.org/t/p/w500/71G1b8bqa7gzP9yU7q2fgNf2t0D.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+      "urls": [
+        "https://streamwish.to/e/nn5l359alfkj",
+        "https://vidhidepro.com/v/sggtvy9zjb3q"
+      ]
+    },
+    {
+      "id": 10809,
+      "tmdbId": 787747,
+      "title": "Shell",
+      "year": "2025",
+      "rating": "5.0",
+      "genres": [
+        "Terror",
+        "Drama",
+        "Suspense"
+      ],
+      "overview": "",
+      "poster": "https://image.tmdb.org/t/p/w500/fDYJh4EYnTevFe9eHOTlSBTeqpj.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/yGH7ke2rbeSI4IZx90UzIrMlWLq.jpg",
+      "urls": [
+        "https://streamwish.to/e/mcnp6oqhq9vu",
+        "https://vidhidepro.com/v/kckvhf98zsdn"
+      ]
+    },
+    {
+      "id": 10810,
+      "tmdbId": 1389172,
+      "title": "En directo",
+      "year": "2026",
+      "rating": "7.0",
+      "genres": [
+        "Crimen",
+        "Suspense"
+      ],
+      "overview": "Una reportera joven y su reticente cámara buscan una historia... y acaban formando parte de una red de extracción ilegal de arena dirigida por una despiadada organización mafiosa.",
+      "poster": "https://image.tmdb.org/t/p/w500/4MQDsOft2xkNxTpOHvULBwKFbbn.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/faJB8DXU0LXwq5ebMLj5drz8S4N.jpg",
+      "urls": [
+        "https://streamwish.to/e/snwv7us9jd7e",
+        "https://vidhidepro.com/v/7g9sq707tb8d"
+      ]
+    },
+    {
+      "id": 10811,
+      "tmdbId": 1444595,
+      "title": "Pioneras: solo querían jugar",
+      "year": "2026",
+      "rating": "7.2",
+      "genres": [
+        "Drama"
+      ],
+      "overview": "España, años setenta. A pesar de que la ideología franquista siguen profundamente arraigada en la sociedad, un grupo de jóvenes pioneras y un promotor ambicioso están a punto de cambiar la historia del fútbol femenino.",
+      "poster": "https://image.tmdb.org/t/p/w500/coXlNNeiySibclnnqzHOuQIqGm.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/vJryAefq6Ec6NiYdKTvXbFMRalB.jpg",
+      "urls": [
+        "https://streamwish.to/e/m33kwvdbmsl0",
+        "https://vidhidepro.com/v/m23o3o3ky3al"
+      ]
+    },
+    {
+      "id": 10812,
+      "tmdbId": 1627217,
+      "title": "Basta Mamá",
+      "year": "2026",
+      "rating": "6.9",
+      "genres": [
+        "Comedia",
+        "Romance",
+        "Drama"
+      ],
+      "overview": "Fernando, un hombre de 45 años que aún vive con su sobreprotectora madre, intenta ocultarle ese secreto a su moderna novia, quien además es su jefa. Lo que comienza como una pequeña mentira durante una cena de cumpleaños se convierte en un enredo de secretos, choques generacionales y divertidas situaciones que lo obligarán a elegir entre la comodidad de mamá y el amor de su vida.",
+      "poster": "https://image.tmdb.org/t/p/w500/t8EarPqNvaAttgzEmaOWlyawsJF.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/mlq3sZRQzcUmkGJSX1PZ7EMN1Bz.jpg",
+      "urls": [
+        "https://streamwish.to/e/usygyqu397tl",
+        "https://vidhidepro.com/v/lg26ool7i64m"
+      ]
+    },
+    {
+      "id": 10813,
+      "tmdbId": 1288059,
+      "title": "Quiero tu sexo",
+      "year": "2026",
+      "rating": "6.0",
+      "genres": [
+        "Comedia"
+      ],
+      "overview": "Cuando el joven e ingenuo Elliot consigue un emocionante trabajo para Erika Tracy, una reconocida artista, ícono y provocadora, sus fantasías se hacen realidad cuando ella lo elige para convertirlo en su musa sexual. Pero Elliot pronto descubre que la situación lo supera, mientras Erika lo conduce por un viaje mucho más profundo de lo que jamás habría imaginado, adentrándolo en un mundo de sexo, obsesión, poder, traición y asesinato.",
+      "poster": "https://image.tmdb.org/t/p/w500/aMFx35t0T61S1ILDZrycPFRu95u.jpg",
+      "backdrop": "https://image.tmdb.org/t/p/w1280/hJDq4JjXor9VLeoOHINJ3Jqxqhp.jpg",
+      "urls": [
+        "https://streamwish.to/e/megwmorny2fm",
+        "https://vidhidepro.com/v/cqzxy4q3rhs8"
       ]
     }
   ]
