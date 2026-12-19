@@ -1,0 +1,24 @@
+{
+    "replaces": {
+        "biz.com": "www.poseidonhd2.co",
+        "c3.xyz": "cuevana.fo",
+        "embed.net": "streamsito.com"
+    },
+    "scripts": {
+        "biz": {
+            "regex": "videos\\\":(.+?),\\\"downloads",
+            "regex2": "url = \u0027(.+?)\u0027",
+            "idioma": "spanish",
+            "idioma2": "english"
+        },
+        "embed": {
+            "regex": "go_to_playerVast\\(\u0027(.+?)\u0027"
+        },
+        "pelisgratis": {
+            "regex": "data-link=\"(.+?)\"",
+            "url": "https://player.pelisgratishd.io",
+            "replace": "/external/v2/external.php?h=",
+            "replace2": "/playdir/"
+        }
+    }
+}
