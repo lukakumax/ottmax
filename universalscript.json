@@ -158,7 +158,7 @@
         ],
         "dood": [
             {
-                "pre": "\u003chtml\u003e\n\t\u003chead\u003e\n\t\t\u003cscript\u003e\n\t\t\th = \u0027[]\u0027;\n\t\t\tlink = location.href;\n\t\t\twindow.HTMLOUT.useget(link,h,true,\u0027\u0027);\n\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e",
+                "pre": "\u003chtml\u003e\n\t\u003chead\u003e\n\t\t\u003cscript\u003e\n\t\t\th = \u0027[]\u0027;\n\t\t\tlink = location.href.replace(/vide0\\.net/i, \u0027playmogo.com\u0027);\n\t\t\twindow.HTMLOUT.useget(link,h,true,\u0027\u0027);\n\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e",
                 "post": ""
             },
             {
@@ -168,7 +168,7 @@
         ],
         "good": [
             {
-                "pre": "\u003chtml\u003e\n\t\u003chead\u003e\n\t\t\u003cscript\u003e\n\t\t\th = \u0027[]\u0027;\n\t\t\tlink = location.href;\n\t\t\twindow.HTMLOUT.useget(link,h,true,\u0027\u0027);\n\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e",
+                "pre": "\u003chtml\u003e\n\t\u003chead\u003e\n\t\t\u003cscript\u003e\n\t\t\th = \u0027[]\u0027;\n\t\t\tlink = location.href.replace(/vide0\\.net/i, \u0027playmogo.com\u0027);\n\t\t\twindow.HTMLOUT.useget(link,h,true,\u0027\u0027);\n\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e",
                 "post": ""
             },
             {
