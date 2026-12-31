@@ -36,7 +36,7 @@
         },
         {
             "server": "dood",
-            "regex": "doodstream|d0o0d|d0000d|d-s.io|dood|vide0.net"
+            "regex": "doodstream|d0o0d|d0000d|d-s.io|dood|vide0.net|playmogo"
         },
         {
             "server": "plus",
@@ -163,7 +163,7 @@
             },
             {
                 "pre": "\u003chtml\u003e\n\t\u003chead\u003e\n\t\t\u003cscript src=\u0027https://code.jquery.com/jquery-3.4.1.min.js\u0027 integrity=\u0027sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=\u0027 crossorigin=\u0027anonymous\u0027\u003e\u003c/script\u003e\n\t\t\u003cscript\u003etry{\n\t\t\tencoded = \u0027",
-                "post": "\u0027;\n\t\t\tencoded = atob(encoded);\n\t\t\tlink = encoded.match(\u0027get\\\\(\\\u0027(/pass_md5.+?)\\\u0027,\u0027)[1];\n\t\t\tlink = location.origin + link;\n\tregex = /function makePlay\\(\\)([\\s\\S]+?)\\};/;\t\tscript = \u0027function makePlay()\u0027+encoded.match(regex)[1]+\u0027};\u0027;\n\t\t\teval(script);\n\t\t\tvar xhr = new XMLHttpRequest();\n\t\t\txhr.open(\u0027GET\u0027, link);\n\t\t\txhr.onload = function() {\n\t\t\t\twindow.HTMLOUT.finalizar(xhr.responseText + makePlay(), location.origin, location.origin);\n\t\t\t};\n\t\t\txhr.onerror = function() {\n\t\t\t\twindow.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027);\n\t\t\t};\n\t\t\txhr.send();\n}catch(error){window.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027);}\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e"
+                "post": "\u0027;\n\t\t\tencoded = atob(encoded);\n\t\t\tvar mPass = encoded.match(/(\\/pass_md5\\/[^\u0027\"\\s]+)/);\n\t\t\tif (!mPass || !mPass[1]) { window.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027); }\n\t\t\telse {\n\t\t\t\tvar passPath = mPass[1];\n\t\t\t\tlink = location.origin + passPath;\n\t\t\t\tvar token = passPath.split(\u0027/\u0027).pop() || \u0027\u0027;\n\t\t\t\tvar makeSuffix = function() {\n\t\t\t\t\tvar chars = \u0027ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789\u0027;\n\t\t\t\t\tvar a = \u0027\u0027;\n\t\t\t\t\tfor (var i = 0; i \u003c 10; i++) { a += chars.charAt(Math.floor(Math.random() * chars.length)); }\n\t\t\t\t\treturn a + \u0027?token=\u0027 + token + \u0027\u0026expiry=\u0027 + Date.now();\n\t\t\t\t};\n\t\t\t\ttry {\n\t\t\t\t\tvar regex = /function makePlay\\(\\)([\\s\\S]+?)\\};/;\n\t\t\t\t\tvar mPlay = encoded.match(regex);\n\t\t\t\t\tif (mPlay \u0026\u0026 mPlay[1]) {\n\t\t\t\t\t\teval(\u0027function makePlay()\u0027 + mPlay[1] + \u0027};\u0027);\n\t\t\t\t\t\tif (typeof makePlay === \u0027function\u0027) { makeSuffix = makePlay; }\n\t\t\t\t\t}\n\t\t\t\t} catch (mpErr) {}\n\t\t\t\tvar xhr = new XMLHttpRequest();\n\t\t\t\txhr.open(\u0027GET\u0027, link);\n\t\t\t\txhr.onload = function() {\n\t\t\t\t\tvar base = (xhr.responseText || \u0027\u0027).trim();\n\t\t\t\t\tif (base \u0026\u0026 base.indexOf(\u0027http\u0027) === 0) {\n\t\t\t\t\t\twindow.HTMLOUT.finalizar(base + makeSuffix(), location.origin, location.origin);\n\t\t\t\t\t} else {\n\t\t\t\t\t\twindow.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027);\n\t\t\t\t\t}\n\t\t\t\t};\n\t\t\t\txhr.onerror = function() {\n\t\t\t\t\twindow.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027);\n\t\t\t\t};\n\t\t\t\txhr.send();\n\t\t\t}\n}catch(error){window.HTMLOUT.finalizar(\u0027\u0027,\u0027\u0027,\u0027\u0027);}\t\t\u003c/script\u003e\n\t\u003c/head\u003e\n\t\u003cbody\u003e\n\t\u003c/body\u003e\n\u003c/html\u003e"
             }
         ],
         "good": [
