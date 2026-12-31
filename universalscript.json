@@ -16,7 +16,7 @@
     "servers": [
         {
             "server": "wish",
-            "regex": "streamwish|wishembed|embedwish|wishfast|obeywish|swhoi.com|playerwish|hlswish|pfwish|okhd.nu|ghbrisk|hglink|vsembed|filesunny"
+            "regex": "streamwish|wishembed|embedwish|wishfast|obeywish|swhoi.com|playerwish|hlswish|pfwish|okhd.nu|ghbrisk|hglink|vsembed"
         },
         {
             "server": "moon",
