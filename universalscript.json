@@ -64,7 +64,7 @@
         },
         {
             "server": "filesunny",
-            "regex": "filesunny"
+            "regex": "filesunny-play.com"
         }
     ],
     "scripts": {
