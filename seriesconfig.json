@@ -1,0 +1,17 @@
+{
+  "hostAliases": {
+    "cuevana.fo": "cuevana.fo"
+  },
+  "rules": {
+    "cuevana.fo": {
+      "mode": "template",
+      "slugRegex": "/serie/([^/?#]+)",
+      "episodeTemplate": "https://{host}/episodio/{slug}-temporada-{season}-episodio-{episode}",
+      "htmlRegex": "href=\"(/episodio/[^\"]*-temporada-{season}-episodio-{episode})\"",
+      "availableEpisodesRegexes": [
+        "\"season\"\\s*:\\s*\"?(\\d+)\"?\\s*,\\s*\"episode\"\\s*:\\s*\"?(\\d+)\"?",
+        "temporada-(\\d+)-episodio-(\\d+)"
+      ]
+    }
+  }
+}
