@@ -29,7 +29,7 @@
         },
         {
             "server": "lions",
-            "regex": "minochinos|vidhide|filelions|ryderjet|mivalyo|dinisglows|dintezuvio|callistanise|morencius|vidhigh-play",
+            "regex": "vidhigh-play|minochinos|vidhide|filelions|ryderjet|mivalyo|dinisglows|dintezuvio|callistanise|morencius",
             "label": "Lions",
             "priority": 5
         },
