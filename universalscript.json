@@ -1,6 +1,7 @@
 {
     "hosts": {
         "biz.com": "www.poseidonhd2.co",
+        "c3.xyz": "cuevana.fo",
         "24.li": "ww1.pelis24.li",
         "e.net": "kllamrd.org",
         "e.org": "embed69.org",
@@ -16,55 +17,81 @@
     "servers": [
         {
             "server": "wish",
-            "regex": "streamwish|wishembed|embedwish|wishfast|obeywish|swhoi.com|playerwish|hlswish|pfwish|okhd.nu|ghbrisk|hglink|vsembed"
+            "regex": "streamwish|wishembed|embedwish|wishfast|obeywish|swhoi.com|playerwish|hlswish|pfwish|okhd.nu|ghbrisk|hglink|vsembed",
+            "label": "Streamwish",
+            "priority": 4
         },
         {
             "server": "moon",
-            "regex": "filemoon|embedmoon|moonembed|fmembed|pfmoon|bysejikuar|bysedikamoum|bysevepoin"
+            "regex": "filemoon|embedmoon|moonembed|fmembed|pfmoon|bysejikuar|bysedikamoum|bysevepoin",
+            "label": "Filemoon",
+            "priority": 10
         },
         {
             "server": "lions",
-            "regex": "minochinos|vidhide|filelions|ryderjet|mivalyo|dinisglows|dintezuvio|callistanise|morencius|vidhigh-play"
+            "regex": "minochinos|vidhide|filelions|ryderjet|mivalyo|dinisglows|dintezuvio|callistanise|morencius|vidhigh-play",
+            "label": "Lions",
+            "priority": 5
         },
         {
             "server": "lamovie",
-            "regex": "lamovie.link|vimeos"
+            "regex": "lamovie.link|vimeos",
+            "label": "Lamovie",
+            "priority": 12
         },
         {
             "server": "filmvip",
-            "regex": "film.la"
+            "regex": "film.la",
+            "label": "Film.la",
+            "priority": 12
         },
         {
             "server": "dood",
-            "regex": "doodstream|d0o0d|d0000d|d-s.io|dood|vide0.net|playmogo"
+            "regex": "doodstream|d0o0d|d0000d|d-s.io|dood|vide0.net|playmogo",
+            "label": "Dood",
+            "priority": 3
         },
         {
             "server": "plus",
-            "regex": "plustream"
+            "regex": "plustream",
+            "label": "Plustream",
+            "priority": 13
         },
         {
             "server": "voe",
-            "regex": "voe.sx|vincentincludesuccessful|brookethoughi|loriwithinfamily"
+            "regex": "voe.sx|vincentincludesuccessful|brookethoughi|loriwithinfamily",
+            "label": "Voe",
+            "priority": 1
         },
         {
             "server": "good",
-            "regex": "goodstream"
+            "regex": "goodstream",
+            "label": "Goodstream",
+            "priority": 11
         },
         {
             "server": "njk",
-            "regex": "njk.com"
+            "regex": "njk.com",
+            "label": "NJK",
+            "priority": 13
         },
         {
             "server": "vidara",
-            "regex": "vidara|czzbgnw"
+            "regex": "vidara|czzbgnw",
+            "label": "Vidara",
+            "priority": 11
         },
         {
             "server": "voeultra",
-            "regex": "voeultra.sx"
+            "regex": "voeultra.sx",
+            "label": "Voe Ultra",
+            "priority": 2
         },
         {
             "server": "filesunny",
-            "regex": "filesunny-play.com"
+            "regex": "filesunny-play.com",
+            "label": "Filesunny",
+            "priority": 6
         }
     ],
     "scripts": {
