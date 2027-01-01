@@ -1,7 +1,4 @@
 {
-  "hostAliases": {
-    "cuevana.fo": "cuevana.fo"
-  },
   "rules": {
     "cuevana.fo": {
       "mode": "template",
