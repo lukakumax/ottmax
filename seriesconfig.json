@@ -22,5 +22,17 @@
       "challengeRegex": "LINK_CHALLENGE\\s*=\\s*'([^']+)'",
       "saltRegex": "LINK_SALT\\s*=\\s*'([^']+)'"
     }
+  ],
+  "movieImdbProviders": [
+    {
+      "id": "embed69",
+      "enabled": true,
+      "urlTemplate": "https://embed69.org/f/{imdbId}",
+      "referer": "https://embed69.org/",
+      "extractor": "embed69_aes",
+      "dataLinkRegex": "let\\s+dataLink\\s*=\\s*(\\[.*?\\]);",
+      "challengeRegex": "LINK_CHALLENGE\\s*=\\s*'([^']+)'",
+      "saltRegex": "LINK_SALT\\s*=\\s*'([^']+)'"
+    }
   ]
 }
